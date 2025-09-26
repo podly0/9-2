@@ -1,0 +1,16 @@
+C:\Users\tPalen1s\Documents\C#\Review Exercises\ch09\StringHandling\StringHandling\bin\Debug\net7.0-windows\StringHandling.exe
+C:\Users\tPalen1s\Documents\C#\Review Exercises\ch09\StringHandling\StringHandling\bin\Debug\net7.0-windows\StringHandling.deps.json
+C:\Users\tPalen1s\Documents\C#\Review Exercises\ch09\StringHandling\StringHandling\bin\Debug\net7.0-windows\StringHandling.runtimeconfig.json
+C:\Users\tPalen1s\Documents\C#\Review Exercises\ch09\StringHandling\StringHandling\bin\Debug\net7.0-windows\StringHandling.dll
+C:\Users\tPalen1s\Documents\C#\Review Exercises\ch09\StringHandling\StringHandling\bin\Debug\net7.0-windows\StringHandling.pdb
+C:\Users\tPalen1s\Documents\C#\Review Exercises\ch09\StringHandling\StringHandling\obj\Debug\net7.0-windows\StringHandling.Form1.resources
+C:\Users\tPalen1s\Documents\C#\Review Exercises\ch09\StringHandling\StringHandling\obj\Debug\net7.0-windows\StringHandling.csproj.GenerateResource.cache
+C:\Users\tPalen1s\Documents\C#\Review Exercises\ch09\StringHandling\StringHandling\obj\Debug\net7.0-windows\StringHandling.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tPalen1s\Documents\C#\Review Exercises\ch09\StringHandling\StringHandling\obj\Debug\net7.0-windows\StringHandling.AssemblyInfoInputs.cache
+C:\Users\tPalen1s\Documents\C#\Review Exercises\ch09\StringHandling\StringHandling\obj\Debug\net7.0-windows\StringHandling.AssemblyInfo.cs
+C:\Users\tPalen1s\Documents\C#\Review Exercises\ch09\StringHandling\StringHandling\obj\Debug\net7.0-windows\StringHandling.csproj.CoreCompileInputs.cache
+C:\Users\tPalen1s\Documents\C#\Review Exercises\ch09\StringHandling\StringHandling\obj\Debug\net7.0-windows\StringHandling.dll
+C:\Users\tPalen1s\Documents\C#\Review Exercises\ch09\StringHandling\StringHandling\obj\Debug\net7.0-windows\refint\StringHandling.dll
+C:\Users\tPalen1s\Documents\C#\Review Exercises\ch09\StringHandling\StringHandling\obj\Debug\net7.0-windows\StringHandling.pdb
+C:\Users\tPalen1s\Documents\C#\Review Exercises\ch09\StringHandling\StringHandling\obj\Debug\net7.0-windows\StringHandling.genruntimeconfig.cache
+C:\Users\tPalen1s\Documents\C#\Review Exercises\ch09\StringHandling\StringHandling\obj\Debug\net7.0-windows\ref\StringHandling.dll
